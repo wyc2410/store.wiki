@@ -1,4 +1,5 @@
-logback usage:https://logback.qos.ch/manual/introduction.html
+logback使用文档:https://logback.qos.ch/manual/introduction.html
+比较详细的介绍博客：https://www.cnblogs.com/warking/p/5710303.html
 
 一、log三大类（logger、appender、layout）
 
