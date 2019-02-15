@@ -93,4 +93,4 @@ Layout：日志格式化，负责对输出的日志格式化（以什么形式�
            if (immediateFlush)
              outputStream.flush();
          }
-       
+       ![切换日志框架架构图](https://www.slf4j.org/images/concrete-bindings.png)
