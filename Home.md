@@ -11,7 +11,7 @@ Appender：日志输出目的地，负责日志的输出  （输出到什么 地
 
 Layout：日志格式化，负责对输出的日志格式化（以什么形式展现）
 
-二、LoggerFactory.getLogger(clazz)做了哪些事
+### 二、LoggerFactory.getLogger(clazz)做了哪些事
 
 -   初始化ILoggerFactory，查找配置文件并初始化配置的logger
 
@@ -35,7 +35,7 @@ Layout：日志格式化，负责对输出的日志格式化（以什么形式�
 
 
 
-三、logger.info("msg:{}", message)做了哪些事
+### 三、logger.info("msg:{}", message)做了哪些事
 
 - Logger几个重要的属性：
 
@@ -93,4 +93,7 @@ Layout：日志格式化，负责对输出的日志格式化（以什么形式�
            if (immediateFlush)
              outputStream.flush();
          }
-       ![切换日志框架架构图](https://www.slf4j.org/images/concrete-bindings.png)
+       > 
+
+### 日志框架切换架构图：
+![日志框架切换架构图](https://www.slf4j.org/images/concrete-bindings.png)
